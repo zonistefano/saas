@@ -14,6 +14,9 @@ const items = computed(() => [{
 }, {
   label: 'Changelog',
   to: '/changelog'
+}, {
+  label: 'Contact',
+  to: '/contact'
 }])
 </script>
 
